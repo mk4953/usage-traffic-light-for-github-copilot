@@ -1,0 +1,46 @@
+{
+  "name": "usage-traffic-light-for-github-copilot",
+  "displayName": "Usage Traffic Light for GitHub Copilot",
+  "description": "Shows how much of your monthly GitHub Copilot allowance you have used, in the status bar.",
+  "version": "0.1.0",
+  "publisher": "MevltK",
+  "icon": "images/icon.png",
+  "galleryBanner": {
+    "color": "#24133F",
+    "theme": "dark"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mk4953/usage-traffic-light-for-github-copilot.git"
+  },
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "keywords": [
+    "copilot",
+    "github copilot",
+    "usage",
+    "limits",
+    "premium requests",
+    "status bar"
+  ],
+  "main": "./src/extension.js",
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "command": "copilotUsageStatus.refresh",
+        "title": "Refresh Usage",
+        "category": "Copilot Usage"
+      }
+    ]
+  },
+  "scripts": {
+    "test": "node --test test/quotaParser.test.js"
+  }
+}
