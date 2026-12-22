@@ -2,8 +2,9 @@
   "name": "usage-traffic-light-for-github-copilot",
   "displayName": "Usage Traffic Light for GitHub Copilot",
   "description": "Shows how much of your monthly GitHub Copilot allowance you have used, in the status bar.",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "publisher": "MevltK",
+  "license": "MIT",
   "icon": "images/icon.png",
   "galleryBanner": {
     "color": "#24133F",
